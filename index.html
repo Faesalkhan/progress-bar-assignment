@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="progressbar">
+        <div class="progress" id="progress"></div>
+      </div>
+      <div class="screen active">
+        <label for="fname">Name</label>
+        <input
+          type="text"
+          placeholder="Enter Name"
+          id="fname"
+          name="fname"
+          class="track text-input field"
+        />
+        <label for="place">Place where Driving liscence was issued</label>
+
+        <input
+          type="text"
+          placeholder="Enter Place Name"
+          id="place"
+          name="place"
+          class="track text-input field"
+        />
+        <div class="nav-btns">
+          <button class="next">Next</button>
+        </div>
+      </div>
+      <div class="screen">
+        <label for="issue">Select Issue</label>
+        <select class="track select-input field" name="issue" id="issue">
+          <option value="" selected disabled>Select option</option>
+          <option value="sales">Sales</option>
+          <option value="document-pickup">Document Pickup</option>
+          <option value="document-mismatch">Document Mismatch</option>
+        </select>
+        <label for="issueyear">Issue Year of Liscence</label>
+        <select
+          class="track select-input field"
+          name="issueyear"
+          id="issueyear"
+        >
+          <option value="" selected disabled>Select option</option>
+          <option value="2000">2000</option>
+          <option value="2002">2001</option>
+          <option value="2002">2002</option>
+          <option value="2003">2003</option>
+        </select>
+        <div class="nav-btns">
+          <button class="back">Back</button>
+          <button class="next">Next</button>
+        </div>
+      </div>
+      <div class="screen">
+        <div
+          class="field"
+          style="border: 1px solid black; padding: 5px; border-radius: 10px"
+        >
+          <p>Nature of Driving Liscence</p>
+          <label class="rad" for="gender">
+            Private
+            <span
+              ><input
+                name="nature"
+                id="nature-private"
+                type="radio"
+                class="track radio-input"
+            /></span>
+          </label>
+          <label class="rad" for="gender">
+            Commercial
+            <span
+              ><input
+                name="nature"
+                id="nature-commercial"
+                type="radio"
+                class="track radio-input"
+            /></span>
+          </label>
+        </div>
+
+        <div
+          class="field"
+          style="
+            border: 1px solid black;
+            padding: 5px;
+            border-radius: 10px;
+            margin-top: 10px;
+          "
+        >
+          <p>Type of Previous Driving Liscence</p>
+          <label class="rad" for="age">
+            Page Driving Liscence
+            <span
+              ><input
+                name="typeDL"
+                id="typeDL"
+                type="radio"
+                class="track radio-input"
+            /></span>
+          </label>
+          <label class="rad" for="age">
+            Smart Driving Liscence
+            <span
+              ><input
+                name="typeDL"
+                id="typeDL"
+                type="radio"
+                class="track radio-input"
+            /></span>
+          </label>
+        </div>
+        <div class="nav-btns">
+          <button class="back">Back</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
