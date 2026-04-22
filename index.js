@@ -49,20 +49,6 @@ document.querySelectorAll(".back").forEach((btn) => {
   });
 });
 
-function isScreenComplete(screen) {
-  const fields = screen.querySelectorAll(".track");
-
-  return [...fields].every((field) => {
-    if (field.type === "radio") {
-      return document.querySelector(`input[name="${field.name}"]:checked`);
-    }
-    if (field.tagName === "SELECT") {
-      return field.value !== "";
-    }
-    return field.value.trim().length >= 3;
-  });
-}
-
 function updateProgress() {
   const percent = (completed.size / allInputsLength) * 100;
   progress.style.width = percent + "%";
